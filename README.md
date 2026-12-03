@@ -5,7 +5,7 @@
 **A lifecycle framework for GenAI across mitigation, preparedness, response, and recovery,
 with a hurricane damage-assessment case study on Florida street-view and satellite imagery.**
 
-[**🌐 Project website**](https://rayford295.github.io/GenAI4Dresilience/) · [Framework](./docs/lifecycle_framework.md) · [Case study](./docs/case_study.md) · [Challenges](./docs/challenges_and_outlook.md) · [References](./docs/references.md) · [中文导读](./README_zh.md)
+[**🌐 Project website**](https://rayford295.github.io/GenAI4Dresilience/) · [Results](./results/) · [Figures](./figure/) · [中文导读](./README_zh.md)
 
 <img src="./figure/fig1_lifecycle_framework.png" alt="Lifecycle framework" width="820">
 
@@ -19,9 +19,9 @@ Book chapter for **_Geography in the Age of Generative AI: Innovations in Mappin
 
 ## What is in the chapter
 
-- **Lifecycle framework.** GenAI as a cross-cutting layer combining generation, multimodal understanding, reasoning, and multi-agent collaboration, with phase-specific tasks, products, and safeguards. → [docs/lifecycle_framework.md](./docs/lifecycle_framework.md)
-- **Case study.** Hurricane Ian 2022 (300 cross-view street-view + satellite pairs) and Hurricane Milton 2024 (300 bi-temporal street-view pairs). Three stages: selective image restoration, GenAI-assisted damage recognition, reasoning and report generation. → [docs/case_study.md](./docs/case_study.md)
-- **Challenges.** Responsibility, autonomy, and equity as complementary directions. → [docs/challenges_and_outlook.md](./docs/challenges_and_outlook.md)
+- **Lifecycle framework.** GenAI as a cross-cutting layer combining generation, multimodal understanding, reasoning, and multi-agent collaboration, with phase-specific tasks, products, and safeguards.
+- **Case study.** Hurricane Ian 2022 (300 cross-view street-view + satellite pairs) and Hurricane Milton 2024 (300 bi-temporal street-view pairs). Three stages: selective image restoration, GenAI-assisted damage recognition, reasoning and report generation.
+- **Challenges.** Responsibility, autonomy, and equity as complementary directions.
 
 ## Key results
 
@@ -38,14 +38,13 @@ Full tables as CSV in [results/](./results/); all chapter figures in [figure/](.
 
 ```text
 index.html      project website (GitHub Pages)
-docs/           chapter text: framework, case study, challenges, references
 figure/         Figures 1–6
 results/        Tables 1–5 as CSV
 code/           map.py (Figure 2 base map), metrics.py (Q and NCSE definitions)
 CITATION.cff
 ```
 
-Prompts, raw model outputs, and pipeline code will be released after publication. Source imagery follows the CVDisaster and BiTemporal dataset licenses.
+The chapter text, prompts, raw model outputs, and pipeline code are not in this repository; the code will be released after publication. Source imagery follows the CVDisaster and BiTemporal dataset licenses.
 
 ## Citation
 

@@ -1,6 +1,6 @@
 # Results
 
-CSV versions of the chapter tables. See [docs/case_study.md](../docs/case_study.md) for context and metric definitions.
+CSV versions of the chapter tables. Metric definitions (Q, NCSE) are in [code/metrics.py](../code/metrics.py).
 
 | File | Chapter table |
 |---|---|
