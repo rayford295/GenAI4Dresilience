@@ -64,4 +64,4 @@ Prompts, raw model outputs, and pipeline code will be released after publication
 
 [disaster-crossview-datasets](https://github.com/Rayford-AI/disaster-crossview-datasets) · [Agent4Disaster](https://github.com/rayford295/Agent4Disaster) · [Sat2Street-DisasterGen](https://github.com/rayford295/Sat2Street-DisasterGen) · [DamageArbiter](https://github.com/rayford295/DamageArbiter) · [Bi-Temporal-StreetView](https://github.com/rayford295/Bi-Temporal-StreetView) · [DisasterVLP](https://github.com/rayford295/DisasterVLP)
 
-**Contact:** Yifan Yang, Texas A&M University · yyang295@tamu.edu · [@rayford295](https://github.com/rayford295)
+**Contact:** Yifan Yang, Texas A&M University · yyf990925@gmail.com · [@rayford295](https://github.com/rayford295)
